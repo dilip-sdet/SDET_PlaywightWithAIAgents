@@ -4,8 +4,8 @@ let testExecution = Promise.resolve("Test Executio is completed")
 
 Promise.all([scenarioCreation, testcaseCreation, testExecution]).then((response)=>{
     console.log(response);
-}).catch(()=>{
-    console.log("error to be handle");
+}).catch((error)=>{
+    console.log(error);
 }).finally(()=>{
     console.log("Code works successfully")
 })

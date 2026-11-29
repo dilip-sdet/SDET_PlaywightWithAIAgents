@@ -1,10 +1,10 @@
-let fastServer = new Promise(function (resolve) {
+let fastServer = new Promise(function (resolve, reject) {
     setTimeout(function () {
         resolve("Fast 100ms")
     }), 100
 });
 
-let slowServer = new Promise(function (resolve) {
+let slowServer = new Promise(function (resolve, reject) {
     setTimeout(function () {
         resolve("Fast 500ms")
     }), 500

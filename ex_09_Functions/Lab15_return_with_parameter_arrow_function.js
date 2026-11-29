@@ -1,4 +1,4 @@
-let mul = (a,b)=>{
+let mul = (a, b) => {
     return (a*b);
 }
 
