@@ -1,0 +1,1 @@
+export let welcomeMessage = "Welcome to Javascript";
